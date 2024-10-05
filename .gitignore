@@ -25,7 +25,6 @@ packages/frontend/next-env.d.ts
 
 # Editor directories and files
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -44,3 +43,7 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
