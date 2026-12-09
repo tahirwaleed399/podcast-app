@@ -6,9 +6,9 @@
     "test": "tests"
   },
   "scripts": {
-    "start": "node init && node dist/app.js",
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/app.ts",
-    "build": "node init && tsc",
+    "start": "node dist/app.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "tsc",
     "test": "jest",
     "test:watch": "jest --watch"
   },

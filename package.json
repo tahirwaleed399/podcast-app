@@ -6,13 +6,13 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "node init && concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "node init && npm run dev -w packages/backend",
-    "dev:frontend": "node init && npm run dev -w packages/frontend",
-    "build": "node init && npm run build --workspaces",
-    "start": "node init && concurrently \"npm run start:backend\" \"npm run start:frontend\"",
-    "start:backend": "node init && npm run start -w packages/backend",
-    "start:frontend": "node init && npm run start -w packages/frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm run dev -w packages/backend",
+    "dev:frontend": "npm run dev -w packages/frontend",
+    "build": "npm run build --workspaces",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "npm run start -w packages/backend",
+    "start:frontend": "npm run start -w packages/frontend",
     "test:backend": "npm run test -w packages/backend"
   },
   "devDependencies": {
